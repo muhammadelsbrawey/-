@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة تعليم البرمجة بالفيديو</title>
+</head>
+<body style="font-family:Arial,sans-serif; direction:rtl; text-align:center; color:white; background:linear-gradient(135deg,#0f2027,#203a43,#2c5364); background-size:400% 400%; animation:bgMove 12s infinite; scroll-behavior:smooth;">
+
+<!-- الحركة الخلفية -->
+<style>
+@keyframes bgMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+</style>
+
+<!-- القائمة العلوية -->
+<nav style="background-color: rgba(0,102,153,0.9); display:flex; justify-content:center; gap:18px; padding:8px 0; position:sticky; top:0; z-index:1000; border-bottom:2px solid #00ffff; border-radius:0 0 10px 10px;">
+  <a href="#why" style="color:white; text-decoration:none; font-weight:bold; font-size:14px; transition:0.3s;">لماذا تحب البرمجة</a>
+  <a href="#courses" style="color:white; text-decoration:none; font-weight:bold; font-size:14px; transition:0.3s;">الدورات</a>
+  <a href="#topics" style="color:white; text-decoration:none; font-weight:bold; font-size:14px; transition:0.3s;">المواضيع الإضافية</a>
+  <a href="#projects" style="color:white; text-decoration:none; font-weight:bold; font-size:14px; transition:0.3s;">المشاريع العملية</a>
+  <a href="#contact" style="color:white; text-decoration:none; font-weight:bold; font-size:14px; transition:0.3s;">اتصل بنا</a>
+</nav>
+
+<!-- الهيدر -->
+<header style="padding:60px 20px; background:rgba(0,0,0,0.5);">
+  <h1 style="font-size:40px; text-shadow:0 0 25px #00ffff;">تعليم البرمجة 😈</h1>
+  <p style="margin:10px 0; font-size:20px;">تعلم البرمجة من الصفر بالفيديوهات باللغة العربية 💻</p>
+</header>
+
+<!-- لماذا تحب البرمجة -->
+<section id="why" style="margin:40px 15px; padding:50px 20px; background:rgba(255,255,255,0.1); border-radius:25px;">
+  <h2 style="margin-bottom:25px; font-size:30px;">💡 لماذا تحب البرمجة؟</h2>
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
+    <div style="background:rgba(0,255,255,0.25); padding:25px; border-radius:20px; width:240px; font-weight:bold; font-size:18px; transition:0.3s;">💻 الإبداع: ابتكر أي فكرة تخطر على بالك.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:25px; border-radius:20px; width:240px; font-weight:bold; font-size:18px; transition:0.3s;">📈 الطلب الوظيفي: مبرمجين مطلوبين في كل مكان.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:25px; border-radius:20px; width:240px; font-weight:bold; font-size:18px; transition:0.3s;">🌍 الحرية: العمل من أي مكان، مشاريعك الخاصة.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:25px; border-radius:20px; width:240px; font-weight:bold; font-size:18px; transition:0.3s;">🎯 حل المشكلات: التفكير المنطقي وتنظيم الأفكار.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:25px; border-radius:20px; width:240px; font-weight:bold; font-size:18px; transition:0.3s;">🏆 الإنجاز: رؤية مشروعك يعمل بعد ساعات من التعلم.</div>
+  </div>
+</section>
+
+<!-- كروت الدورات -->
+<section id="courses" style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin:50px 0;">
+  <div style="background:rgba(255,255,255,0.1); padding:30px; width:280px; border-radius:25px; transition:0.3s;">
+    <h3 style="margin-bottom:20px; font-size:24px;">HTML</h3>
+    <p style="margin-bottom:20px; font-size:16px; line-height:1.6;">لغة لبناء هيكل صفحات الويب: العناوين، الفقرات، الروابط والصور.</p>
+    <button style="padding:14px 30px; font-size:16px; border:none; border-radius:12px; cursor:pointer; background:linear-gradient(45deg,#00ffcc,#00ccff); font-weight:bold; transition:0.3s;" onclick="openVideo('html')">شاهد الفيديو</button>
+  </div>
+  <div style="background:rgba(255,255,255,0.1); padding:30px; width:280px; border-radius:25px; transition:0.3s;">
+    <h3 style="margin-bottom:20px; font-size:24px;">CSS</h3>
+    <p style="margin-bottom:20px; font-size:16px; line-height:1.6;">لغة تصميم صفحات الويب: الألوان، الخطوط، الأزرار، والتنسيق العام.</p>
+    <button style="padding:14px 30px; font-size:16px; border:none; border-radius:12px; cursor:pointer; background:linear-gradient(45deg,#00ffcc,#00ccff); font-weight:bold; transition:0.3s;" onclick="openVideo('css')">شاهد الفيديو</button>
+  </div>
+  <div style="background:rgba(255,255,255,0.1); padding:30px; width:280px; border-radius:25px; transition:0.3s;">
+    <h3 style="margin-bottom:20px; font-size:24px;">JavaScript</h3>
+    <p style="margin-bottom:20px; font-size:16px; line-height:1.6;">لغة برمجة للتفاعل والتحكم في صفحات الويب: أزرار، حركات، بيانات.</p>
+    <button style="padding:14px 30px; font-size:16px; border:none; border-radius:12px; cursor:pointer; background:linear-gradient(45deg,#00ffcc,#00ccff); font-weight:bold; transition:0.3s;" onclick="openVideo('js')">شاهد الفيديو</button>
+  </div>
+  <div style="background:rgba(255,255,255,0.1); padding:30px; width:280px; border-radius:25px; transition:0.3s;">
+    <h3 style="margin-bottom:20px; font-size:24px;">Python</h3>
+    <p style="margin-bottom:20px; font-size:16px; line-height:1.6;">لغة برمجة قوية للتطبيقات العامة، الألعاب، البيانات، والذكاء الاصطناعي.</p>
+    <button style="padding:14px 30px; font-size:16px; border:none; border-radius:12px; cursor:pointer; background:linear-gradient(45deg,#00ffcc,#00ccff); font-weight:bold; transition:0.3s;" onclick="openVideo('python')">شاهد الفيديو</button>
+  </div>
+</section>
+
+<!-- المواضيع الإضافية -->
+<section id="topics" style="margin:50px 15px; padding:40px 25px; background:rgba(255,255,255,0.1); border-radius:25px;">
+  <h2 style="margin-bottom:25px; font-size:28px;">📌 مواضيع إضافية</h2>
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px;">
+    <div style="background:rgba(0,255,255,0.25); padding:20px 25px; border-radius:20px; width:250px; font-weight:bold; font-size:17px; transition:0.3s;">أساسيات Git و GitHub<br>تعلم إدارة الإصدارات ومشاركة المشاريع مع المطورين.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:20px 25px; border-radius:20px; width:250px; font-weight:bold; font-size:17px; transition:0.3s;">مقدمة في قواعد البيانات<br>فهم SQL و NoSQL وكيفية تخزين واسترجاع البيانات.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:20px 25px; border-radius:20px; width:250px; font-weight:bold; font-size:17px; transition:0.3s;">HTML5 & CSS3 متقدم<br>تقنيات متقدمة لتصميم صفحات ويب جذابة وسريعة.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:20px 25px; border-radius:20px; width:250px; font-weight:bold; font-size:17px; transition:0.3s;">JavaScript متقدم<br>إضافة التفاعلات الديناميكية والتحكم الكامل بالصفحة.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:20px 25px; border-radius:20px; width:250px; font-weight:bold; font-size:17px; transition:0.3s;">مشاريع عملية للمبتدئين<br>تطبيق عملي لتعلم بناء صفحات وتطبيقات حقيقية من الصفر.</div>
+  </div>
+</section>
+
+<!-- المشاريع العملية -->
+<section id="projects" style="margin:50px 15px; padding:40px 25px; background:rgba(255,255,255,0.1); border-radius:25px;">
+  <h2 style="margin-bottom:25px; font-size:28px;">🚀 مشاريع عملية</h2>
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px;">
+    <div style="background:rgba(0,255,255,0.25); padding:20px; border-radius:20px; width:250px; font-size:16px; transition:0.3s;">موقع شخصي كامل<br>بناء موقع متكامل يعرض سيرتك الذاتية ومشاريعك.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:20px; border-radius:20px; width:250px; font-size:16px; transition:0.3s;">تطبيق To-Do<br>تعلم JavaScript من خلال تطبيق عملي لإدارة المهام اليومية.</div>
+    <div style="background:rgba(0,255,255,0.25); padding:20px; border-radius:20px; width:250px; font-size:16px; transition:0.3s;">لعبة صغيرة بالمتصفح<br>مشروع بسيط يشرح أساسيات التفاعل مع المستخدم والتحكم بالصفحة.</div>
+  </div>
+</section>
+
+<!-- قسم الاتصال -->
+<section id="contact" style="margin:40px 15px; padding:45px 25px; background:rgba(255,255,255,0.1); border-radius:25px;">
+  <h2 style="margin-bottom:25px; font-size:28px;">✉️ اتصل بنا</h2>
+  <p>البريد الإلكتروني: <a href="mailto:example@example.com" style="color:#00ffff;">futurecoders40@gmail.com</a></p
+</section>
+
+<!-- الفوتر -->
+<footer style="padding:25px; background:rgba(0,0,0,0.6); margin-top:40px; font-size:17px;">
+<p>© 2025 منصة تعليم البرمجة</p>
+<p>حول :يعتمد هذا الموقع على تجميع محتوى تعليمي من مصادر مفتوحة مثل يوتيوب بغرض التعليم ونشر المعرفة فقط، دون أي انتهاك لحقوق الملكية الفكرية.
+في حال اعتراض أي جهة على محتوى معين، سيتم التعامل مع الطلب فورًا. </p>
+</footer>
+
+<script>
+const videos = {
+  html:"https://www.youtube.com/@Codezilla",
+  css:"https://www.youtube.com/@Codezilla",
+  js:"https://www.youtube.com/@OctuCode",
+  python:"https://www.youtube.com/@OctuCode"
+};
+function openVideo(lang){
+  if(videos[lang]){
+    window.open(videos[lang],'_blank');
+  } else {
+    alert("الفيديو غير موجود");
+  }
+}
+</script>
+</body>
+</html>
